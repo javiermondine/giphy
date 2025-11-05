@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+:root {
+  --bg: #0f1222;
+  --card: #171a33;
+  --text: #e6e9f2;
+  --muted: #9aa3bf;
+  --primary: #6c63ff;
+  --primary-2: #4f48d3;
+  --shadow: 0 14px 40px rgba(0,0,0,.35);
+  --radius: 14px;
+}
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background:
+    radial-gradient(900px 500px at 10% 0%, rgba(108,99,255,.15), transparent 60%),
+    linear-gradient(160deg, #0a0c18, var(--bg) 60%);
+  color: var(--text);
+}
+
+.container {
+  max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem; text-align: center;
+}
+
+h1 { margin: 0 0 1rem; font-weight: 800; letter-spacing: .4px; }
+.hint { color: var(--muted); margin-top: 1rem; }
+
+.controls { display: flex; gap: .5rem; justify-content: center; margin-bottom: 1rem; flex-wrap: wrap; }
+.controls input {
+  width: 260px; padding: .85rem 1rem; border-radius: 10px; border: 1px solid rgba(255,255,255,.08);
+  background: var(--card); color: var(--text); outline: none;
+}
+.controls input::placeholder { color: #aab2d4; }
+.controls input:focus { border-color: #8f89ff; box-shadow: 0 0 0 3px rgba(108,99,255,.2); }
+
+.btn { appearance: none; border: none; cursor: pointer; color: #0a0c18; background: linear-gradient(180deg, var(--primary), var(--primary-2)); padding: .85rem 1.1rem; border-radius: 10px; font-weight: 700; box-shadow: 0 10px 24px rgba(108,99,255,.25); }
+.btn:hover { filter: brightness(1.05); }
+.btn:active { transform: translateY(1px); }
+.btn-secondary { color: var(--text); background: #23274b; box-shadow: none; border: 1px solid rgba(255,255,255,.08); }
+
+.viewer { position: relative; background: var(--card); border: 1px solid rgba(255,255,255,.06); border-radius: var(--radius); padding: 1rem; box-shadow: var(--shadow); min-height: 340px; display: grid; place-items: center; overflow: hidden; }
+.viewer img { max-width: 100%; max-height: 60vh; width: auto; height: auto; border-radius: 12px; display: none; }
+.status { color: var(--muted); }
+
+.error { color: #ff9fbf; }

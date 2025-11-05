@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giphy Mini App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Buscador de GIFs</h1>
+
+    <div class="controls">
+      <input id="term" type="text" placeholder="Escribe un término (ej. cats)" />
+      <button id="searchBtn" class="btn">Buscar</button>
+      <button id="nextBtn" class="btn btn-secondary">Nuevo GIF</button>
+    </div>
+
+    <div id="viewer" class="viewer">
+      <div id="status" class="status">Cargando...</div>
+      <img id="gif" alt="GIF" />
+    </div>
+
+    <p class="hint">Consejo: añade ?key=TU_API_KEY a la URL para usar tu propia clave de Giphy.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
